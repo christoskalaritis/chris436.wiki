@@ -1,2 +1,2 @@
-Best Regards to Everybody!
+Best Regards 
 Chris436
